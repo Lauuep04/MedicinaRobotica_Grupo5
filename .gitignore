@@ -1,0 +1,32 @@
+```gitignore
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores y entornos de desarrollo
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Variables de entorno y datos privados
+.env
+.env.*
+!.env.example
+
+# Dependencias (si utilizas npm)
+node_modules/
+
+# Archivos generados
+dist/
+build/
+coverage/
+
+# Configuración local
+.local/
+```
