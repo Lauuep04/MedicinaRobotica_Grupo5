@@ -35,9 +35,9 @@
           <summary>Equipo <span aria-hidden="true">⌄</span></summary>
           <div class="team-dropdown">
             <a href="#team-page-title" aria-current="page">Ver todo el equipo</a>
-            <a href="#laura">Laura Echeverry Pérez</a>
-            <a href="#nicolas">Nicolás de Silva Plaza</a>
-            <a href="#carlos">Carlos Ariel Narváez Ramos</a>
+            <a href="laura.html">Laura Echeverry Pérez</a>
+            <a href="nicolas.html">Nicolás de Silva Plaza</a>
+            <a href="carlos.html">Carlos Ariel Narváez Ramos</a>
           </div>
         </details>
         <a href="blog.html">Blog</a>
@@ -55,9 +55,9 @@
             <summary>Equipo y perfiles <span aria-hidden="true">⌄</span></summary>
             <div class="team-dropdown">
               <a href="#team-page-title" aria-current="page">Ver todo el equipo</a>
-              <a href="#laura">Laura Echeverry Pérez</a>
-              <a href="#nicolas">Nicolás de Silva Plaza</a>
-              <a href="#carlos">Carlos Ariel Narváez Ramos</a>
+              <a href="laura.html">Laura Echeverry Pérez</a>
+              <a href="nicolas.html">Nicolás de Silva Plaza</a>
+              <a href="carlos.html">Carlos Ariel Narváez Ramos</a>
             </div>
           </details>
           <a href="blog.html">Noticias y blog</a>
@@ -70,33 +70,44 @@
   </header>
 
   <main>
-    <section class="startup-team-fresh" aria-labelledby="team-page-title">
-      <div class="startup-team-heading">
-        <div class="startup-section-heading-fresh">
-          <p>EQUIPO / PERFILES</p>
-          <h1 id="team-page-title">Las personas detrás de NexoMed</h1>
+    <section class="org-chart-section" aria-labelledby="team-page-title">
+      <header class="org-chart-heading">
+        <p class="presentation-section-tag">EQUIPO / ESTRUCTURA</p>
+        <h1 id="team-page-title">Organigrama de <em>NexoMed Robotics</em></h1>
+        <p>El equipo se organiza en tres áreas complementarias: dirección y experiencia, producto y operaciones, y mercado y finanzas. Selecciona un nombre para conocer su perfil.</p>
+      </header>
+      <div class="org-chart" aria-label="Organigrama de la startup NexoMed Robotics">
+        <p class="org-chart-root">NEXOMED ROBOTICS</p>
+        <div class="org-chart-members">
+          <article class="org-chart-card">
+            <p class="org-chart-label">DIRECCIÓN Y EXPERIENCIA</p>
+            <h2><a href="laura.html">Laura Echeverry Pérez</a></h2>
+            <ul>
+              <li><strong>CEO</strong><span>Visión y liderazgo</span></li>
+              <li><strong>CTO</strong><span>Tecnología y producto</span></li>
+              <li><strong>UX / UI</strong><span>Diseño de experiencia</span></li>
+            </ul>
+            <a class="org-chart-profile-link" href="laura.html">Ver perfil <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="org-chart-card">
+            <p class="org-chart-label">PRODUCTO Y OPERACIONES</p>
+            <h2><a href="nicolas.html">Nicolás de Silva Plaza</a></h2>
+            <ul>
+              <li><strong>CPO</strong><span>Producto y estrategia</span></li>
+              <li><strong>COO</strong><span>Operaciones y ejecución</span></li>
+            </ul>
+            <a class="org-chart-profile-link" href="nicolas.html">Ver perfil <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="org-chart-card">
+            <p class="org-chart-label">MERCADO Y FINANZAS</p>
+            <h2><a href="carlos.html">Carlos Ariel Narváez Ramos</a></h2>
+            <ul>
+              <li><strong>CMO</strong><span>Marketing y comunicación</span></li>
+              <li><strong>CFO</strong><span>Finanzas y viabilidad</span></li>
+            </ul>
+            <a class="org-chart-profile-link" href="carlos.html">Ver perfil <span aria-hidden="true">→</span></a>
+          </article>
         </div>
-        <p>Conoce las responsabilidades y el enfoque de cada integrante del equipo.</p>
-      </div>
-      <div class="startup-team-grid" aria-label="Perfiles personales del equipo">
-        <article class="startup-team-card startup-team-laura" id="laura">
-          <div class="startup-avatar" aria-hidden="true">LE</div>
-          <p>DIRECCIÓN Y EXPERIENCIA</p>
-          <h2>Laura Echeverry Pérez</h2>
-          <ul><li><strong>CEO</strong><span>Visión y liderazgo</span></li><li><strong>CTO</strong><span>Tecnología y producto</span></li><li><strong>UX / UI</strong><span>Diseño de experiencia</span></li></ul>
-        </article>
-        <article class="startup-team-card startup-team-nicolas" id="nicolas">
-          <div class="startup-avatar" aria-hidden="true">NS</div>
-          <p>PRODUCTO Y OPERACIONES</p>
-          <h2>Nicolás de Silva Plaza</h2>
-          <ul><li><strong>CPO</strong><span>Producto y estrategia</span></li><li><strong>COO</strong><span>Operaciones y ejecución</span></li></ul>
-        </article>
-        <article class="startup-team-card startup-team-carlos" id="carlos">
-          <div class="startup-avatar" aria-hidden="true">CN</div>
-          <p>MERCADO Y FINANZAS</p>
-          <h2>Carlos Ariel Narváez Ramos</h2>
-          <ul><li><strong>CMO</strong><span>Marketing y comunicación</span></li><li><strong>CFO</strong><span>Finanzas y viabilidad</span></li></ul>
-        </article>
       </div>
     </section>
   </main>
