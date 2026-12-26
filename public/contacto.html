@@ -68,5 +68,43 @@
       </details>
     </div>
   </header>
+  <main class="contact-main">
+    <section class="contact-panel" aria-labelledby="contact-title">
+      <p class="contact-label">HABLEMOS</p>
+      <h1 id="contact-title">Contacta con <em>NexoMed Robotics</em></h1>
+      <p class="contact-intro">Este formulario es una demostración: no envía tu mensaje ni permite que nos pongamos en contacto contigo.</p>
+      <form class="contact-form" action="gracias.html" method="post">
+        <div class="contact-form-fields">
+          <div class="contact-field">
+            <label for="contact-name">Nombre</label>
+            <input id="contact-name" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="contact-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="contact-field contact-field-full">
+            <label for="contact-subject">Asunto</label>
+            <input id="contact-subject" name="asunto" type="text" required>
+          </div>
+          <div class="contact-field contact-field-full">
+            <label for="contact-message">Mensaje</label>
+            <textarea id="contact-message" name="mensaje" rows="6" required></textarea>
+          </div>
+        </div>
+        <p class="contact-privacy">No utilizaremos tu correo para venderte ni lo compartiremos con fines comerciales. Este formulario es una demostración: no envía ni almacena tus datos.</p>
+        <button class="button button-dark contact-submit" type="submit" disabled>Enviar mensaje <span aria-hidden="true">→</span></button>
+      </form>
+      <noscript><p class="contact-privacy">Activa JavaScript para completar este flujo de demostración.</p></noscript>
+    </section>
+  </main>
+  <script>
+    const contactForm = document.querySelector(".contact-form");
+    contactForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      window.location.href = "gracias.html";
+    });
+    contactForm.querySelector('button[type="submit"]').disabled = false;
+  </script>
 </body>
 </html>
