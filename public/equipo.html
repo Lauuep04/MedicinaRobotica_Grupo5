@@ -31,7 +31,15 @@
         <a href="../index.html">Inicio</a>
         <a href="producto.html">Producto</a>
         <a href="startup.html">Startup</a>
-        <a href="equipo.html" aria-current="page">Equipo</a>
+        <details class="team-menu">
+          <summary>Equipo <span aria-hidden="true">⌄</span></summary>
+          <div class="team-dropdown">
+            <a href="#team-page-title" aria-current="page">Ver todo el equipo</a>
+            <a href="#laura">Laura Echeverry Pérez</a>
+            <a href="#nicolas">Nicolás de Silva Plaza</a>
+            <a href="#carlos">Carlos Ariel Narváez Ramos</a>
+          </div>
+        </details>
         <a href="blog.html">Blog</a>
         <a href="ecosistema.html">Ecosistema</a>
         <a href="legalYfaq.html">Legal y FAQ</a>
@@ -43,7 +51,15 @@
           <a href="../index.html">Inicio</a>
           <a href="producto.html">Producto</a>
           <a href="startup.html">Startup</a>
-          <a href="equipo.html" aria-current="page">Equipo y perfiles</a>
+          <details class="team-menu">
+            <summary>Equipo y perfiles <span aria-hidden="true">⌄</span></summary>
+            <div class="team-dropdown">
+              <a href="#team-page-title" aria-current="page">Ver todo el equipo</a>
+              <a href="#laura">Laura Echeverry Pérez</a>
+              <a href="#nicolas">Nicolás de Silva Plaza</a>
+              <a href="#carlos">Carlos Ariel Narváez Ramos</a>
+            </div>
+          </details>
           <a href="blog.html">Noticias y blog</a>
           <a href="ecosistema.html">Socios y ecosistema</a>
           <a href="contacto.html">Contacto</a>
@@ -52,5 +68,37 @@
       </details>
     </div>
   </header>
+
+  <main>
+    <section class="startup-team-fresh" aria-labelledby="team-page-title">
+      <div class="startup-team-heading">
+        <div class="startup-section-heading-fresh">
+          <p>EQUIPO / PERFILES</p>
+          <h1 id="team-page-title">Las personas detrás de NexoMed</h1>
+        </div>
+        <p>Conoce las responsabilidades y el enfoque de cada integrante del equipo.</p>
+      </div>
+      <div class="startup-team-grid" aria-label="Perfiles personales del equipo">
+        <article class="startup-team-card startup-team-laura" id="laura">
+          <div class="startup-avatar" aria-hidden="true">LE</div>
+          <p>DIRECCIÓN Y EXPERIENCIA</p>
+          <h2>Laura Echeverry Pérez</h2>
+          <ul><li><strong>CEO</strong><span>Visión y liderazgo</span></li><li><strong>CTO</strong><span>Tecnología y producto</span></li><li><strong>UX / UI</strong><span>Diseño de experiencia</span></li></ul>
+        </article>
+        <article class="startup-team-card startup-team-nicolas" id="nicolas">
+          <div class="startup-avatar" aria-hidden="true">NS</div>
+          <p>PRODUCTO Y OPERACIONES</p>
+          <h2>Nicolás de Silva Plaza</h2>
+          <ul><li><strong>CPO</strong><span>Producto y estrategia</span></li><li><strong>COO</strong><span>Operaciones y ejecución</span></li></ul>
+        </article>
+        <article class="startup-team-card startup-team-carlos" id="carlos">
+          <div class="startup-avatar" aria-hidden="true">CN</div>
+          <p>MERCADO Y FINANZAS</p>
+          <h2>Carlos Ariel Narváez Ramos</h2>
+          <ul><li><strong>CMO</strong><span>Marketing y comunicación</span></li><li><strong>CFO</strong><span>Finanzas y viabilidad</span></li></ul>
+        </article>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

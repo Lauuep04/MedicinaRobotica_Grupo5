@@ -97,6 +97,7 @@ a:focus-visible, summary:focus-visible {
 .team-menu summary { cursor: pointer; list-style: none; }
 .team-menu summary::-webkit-details-marker { display: none; }
 .team-menu summary span { margin-left: 4px; color: var(--orange); }
+.team-menu:not([open]) > .team-dropdown { display: none; }
 .team-dropdown {
   position: absolute;
   top: calc(100% + 15px);
@@ -112,6 +113,17 @@ a:focus-visible, summary:focus-visible {
 .team-dropdown a { padding: 8px 10px; font-size: .77rem; text-decoration: none; }
 .team-dropdown a:hover { background: var(--cream); }
 .mobile-menu { display: none; }
+.mobile-menu .team-menu { padding: 0 10px; }
+.mobile-menu .team-menu > summary { padding: 10px 0; font-size: .82rem; }
+.mobile-menu .team-dropdown {
+  position: static;
+  min-width: 0;
+  gap: 0;
+  padding: 0 0 6px 12px;
+  border: 0;
+  box-shadow: none;
+}
+.mobile-menu .team-dropdown a { padding: 8px 10px; font-size: .77rem; }
 
 .hero { background: var(--cream); }
 .hero-inner {
@@ -901,6 +913,8 @@ h1 em { color: #bf6039; font-weight: 500; }
 .presentation-nav { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 34px); }
 .presentation-nav a { color: #526981; font-size: .74rem; font-weight: 800; text-decoration: none; }
 .presentation-nav a:hover { color: var(--presentation-blue); }
+.presentation-nav .team-menu summary { color: #526981; font-size: .74rem; font-weight: 800; }
+.presentation-nav .team-menu summary:hover { color: var(--presentation-blue); }
 .presentation-nav-cta { padding: 11px 14px; border: 1px solid var(--presentation-blue); color: var(--presentation-blue) !important; }
 .presentation-menu { display: none; }
 
@@ -1122,6 +1136,10 @@ h1 em { color: #bf6039; font-weight: 500; }
   .presentation-menu summary span { width: 18px; height: 2px; background: var(--presentation-blue); }
   .presentation-menu nav { position: absolute; top: calc(100% + 10px); right: 0; display: grid; width: 260px; padding: 10px; border: 1px solid #cbdcf1; background: #fff; box-shadow: 0 16px 35px rgba(30,117,215,.12); }
   .presentation-menu nav a { padding: 10px; color: var(--presentation-ink); font-size: .82rem; font-weight: 800; text-decoration: none; }
+  .presentation-menu nav .team-menu { padding: 0 10px; }
+  .presentation-menu nav .team-menu > summary { padding: 10px 0; color: var(--presentation-ink); font-size: .82rem; font-weight: 800; }
+  .presentation-menu nav .team-dropdown { position: static; min-width: 0; gap: 0; padding: 0 0 6px 12px; border: 0; box-shadow: none; }
+  .presentation-menu nav .team-dropdown a { padding: 8px 10px; }
   .presentation-hero { grid-template-columns: 1fr; min-height: 0; padding-top: 20px; }
   .presentation-hero-copy { padding: 45px 0 20px; }
   .presentation-hero h1 { font-size: clamp(3.2rem, 12vw, 5.2rem); }
