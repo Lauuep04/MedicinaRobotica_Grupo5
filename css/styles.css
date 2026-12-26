@@ -114,7 +114,8 @@ a:focus-visible, summary:focus-visible {
 .team-dropdown a:hover { background: var(--cream); }
 .mobile-menu { display: none; }
 .mobile-menu .team-menu { padding: 0 10px; }
-.mobile-menu .team-menu > summary { padding: 10px 0; font-size: .82rem; }
+.mobile-menu .team-menu > summary { display: block; width: auto; height: auto; padding: 10px 0; font-size: .82rem; }
+.mobile-menu .team-menu > summary span { display: inline; width: auto; height: auto; margin-left: 4px; background: none; }
 .mobile-menu .team-dropdown {
   position: static;
   min-width: 0;
@@ -1724,4 +1725,79 @@ h1 em { color: #bf6039; font-weight: 500; }
   .startup-simple-intro { width: calc(100% - 32px); min-height: 150px; padding: 24px 20px; border-radius: 16px; }
   .startup-simple-intro h1 { max-width: 340px; font-size: 2rem; }
   .startup-simple-intro > p { font-size: .6rem; }
+}
+
+.org-chart-section {
+  width: min(1120px, calc(100% - 64px));
+  margin: 0 auto;
+  padding: 76px 0;
+}
+.org-chart-heading { max-width: 1100px; margin-bottom: 38px; }
+.org-chart-heading h1 { margin: 12px 0; font-family: Georgia, serif; font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 500; line-height: 1.05; }
+.org-chart-heading h1 em { color: #bf6039; font-weight: 500; }
+.org-chart-heading > p:last-child { max-width: 650px; margin: 0; color: var(--muted); font-size: .9rem; }
+.org-chart { padding: 8px 18px 0; }
+.org-chart-root { position: relative; width: fit-content; margin: 0 auto; padding: 11px 20px; background: var(--navy); color: var(--cream); font-size: .68rem; font-weight: 900; letter-spacing: .13em; }
+.org-chart-root::after { position: absolute; top: 100%; left: 50%; width: 1px; height: 34px; background: var(--line); content: ""; }
+.org-chart-members { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-top: 34px; }
+.org-chart-members::before { position: absolute; top: 0; right: 16.666%; left: 16.666%; border-top: 1px solid var(--line); content: ""; }
+.org-chart-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 360px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--orange);
+  background: var(--white);
+}
+.org-chart-members .org-chart-card::before { position: absolute; top: -34px; left: 50%; width: 1px; height: 34px; background: var(--line); content: ""; }
+.org-chart-label { margin: 0 0 10px; color: #bf6039; font-size: .62rem; font-weight: 900; letter-spacing: .12em; }
+.org-chart-card h2 { margin: 0 0 20px; font-family: Georgia, serif; font-size: clamp(1.35rem, 2.8vw, 1.8rem); line-height: 1.12; }
+.org-chart-card h2 a { color: inherit; text-decoration: none; }
+.org-chart-card h2 a:hover { color: #bf6039; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 4px; }
+.org-chart-card ul { margin: 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+.org-chart-card li { display: grid; grid-template-columns: 76px 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.org-chart-card li strong { color: #bf6039; font-family: Georgia, serif; }
+.org-chart-card li span { color: var(--muted); font-size: .8rem; }
+.org-chart-profile-link { display: inline-flex; gap: 8px; margin-top: auto; padding-top: 18px; color: #bf6039; font-size: .78rem; font-weight: 800; text-decoration: none; }
+.org-chart-profile-link:hover { text-decoration: underline; }
+
+.member-profile-main { width: min(1000px, calc(100% - 64px)); margin: 0 auto; padding: 72px 0; }
+.member-profile-back { display: inline-flex; margin-bottom: 24px; color: #bf6039; font-size: .78rem; font-weight: 800; text-decoration: none; }
+.member-profile-back:hover { text-decoration: underline; }
+.member-profile { padding: clamp(28px, 6vw, 64px); border-top: 4px solid var(--orange); background: var(--cream); }
+.member-profile > p:first-child { margin: 0 0 10px; color: #bf6039; font-size: .66rem; font-weight: 900; letter-spacing: .12em; }
+.member-profile h1 { margin: 0; font-family: Georgia, serif; font-size: clamp(2.5rem, 7vw, 5rem); font-weight: 500; line-height: 1; }
+.member-profile-intro { max-width: 650px; margin: 20px 0 34px; color: #526174; font-size: 1rem; }
+.member-profile-roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.member-profile-roles article { min-height: 125px; padding: 20px; border: 1px solid var(--line); background: var(--paper); }
+.member-profile-roles h2 { margin: 0 0 8px; color: #bf6039; font-family: Georgia, serif; font-size: 1.15rem; }
+.member-profile-roles p { margin: 0; color: var(--muted); font-size: .82rem; }
+.member-profile-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 30px; }
+.member-profile-nav a { color: var(--navy); font-size: .78rem; font-weight: 800; text-decoration-color: var(--orange); text-underline-offset: 4px; }
+.member-profile-laura { display: grid; grid-template-columns: minmax(220px, .7fr) minmax(0, 1.3fr); align-items: center; gap: clamp(28px, 5vw, 58px); }
+.member-profile-portrait { overflow: hidden; background: var(--navy); }
+.member-profile-portrait img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 24%; }
+.member-profile-content > p:first-child { margin: 0 0 10px; color: #bf6039; font-size: .66rem; font-weight: 900; letter-spacing: .12em; }
+.member-profile-laura .member-profile-roles { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+
+@media (max-width: 790px) {
+  .org-chart-section, .member-profile-main { width: calc(100% - 38px); }
+  .org-chart-section, .member-profile-main { padding: 52px 0; }
+  .org-chart { padding: 8px 0 0; }
+  .org-chart-members { grid-template-columns: 1fr; gap: 18px; padding-top: 34px; }
+  .org-chart-members::before { right: auto; bottom: 0; left: 50%; border-top: 0; border-left: 1px solid var(--line); }
+  .org-chart-card { min-height: 0; }
+  .member-profile-laura { grid-template-columns: 1fr; }
+  .member-profile-portrait { width: min(100%, 300px); justify-self: center; }
+  .org-chart-card { padding: 22px; }
+}
+@media (max-width: 540px) {
+  .org-chart-section, .member-profile-main { width: calc(100% - 32px); }
+  .org-chart-section, .member-profile-main { padding: 42px 0; }
+  .org-chart-members { gap: 18px; }
+  .org-chart-card li { grid-template-columns: 68px 1fr; gap: 8px; }
+  .member-profile-roles { grid-template-columns: 1fr; }
 }
